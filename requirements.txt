@@ -1,0 +1,8 @@
+curl_cffi
+beautifulsoup4
+lxml
+pandas
+jobspipe
+python-jobspy
+httpx
+tqdm
